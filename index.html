@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Awareness Training Module</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Phishing Awareness & Security Training</h1>
+        <p>Learn how to identify social engineering attacks and protect your credentials.</p>
+    </header>
+
+    <main class="container">
+        <!-- Section 1: Overview -->
+        <section class="card">
+            <h2>1. What is Phishing?</h2>
+            <p>Phishing is a social engineering attack where attackers impersonate legitimate organizations to trick victims into revealing sensitive information like passwords, credit card numbers, or personal data.</p>
+        </section>
+
+        <!-- Section 2: Common Indicators -->
+        <section class="card">
+            <h2>2. Red Flags to Watch For</h2>
+            <ul>
+                <li><strong>Generic Greetings:</strong> Emails starting with "Dear Customer" instead of your name.</li>
+                <li><strong>Urgent Language:</strong> Threats like "Account will be suspended in 24 hours!"</li>
+                <li><strong>Mismatched URLs:</strong> Hyperlinks pointing to suspicious or lookalike domains.</li>
+                <li><strong>Unusual Attachments:</strong> Unexpected `.exe`, `.zip`, or macro-enabled files.</li>
+            </ul>
+        </section>
+
+        <!-- Section 3: Best Practices -->
+        <section class="card">
+            <h2>3. Best Practices & Prevention</h2>
+            <ul>
+                <li>Always check the sender's full email address, not just the display name.</li>
+                <li>Hover over links before clicking to verify the destination URL.</li>
+                <li>Enable Multi-Factor Authentication (MFA) on all accounts.</li>
+                <li>Never share passwords or OTPs over email or unverified sites.</li>
+            </ul>
+        </section>
+
+        <!-- Section 4: Interactive Quiz -->
+        <section class="card quiz-section">
+            <h2>4. Knowledge Check (Interactive Quiz)</h2>
+            
+            <div class="question" id="q1">
+                <p><strong>Q1: You receive an urgent email from "security@paypaI.com" (with an 'i' instead of 'l') asking to update your password. What should you do?</strong></p>
+                <button onclick="checkAnswer(this, false)">Click the link immediately to secure your account.</button>
+                <button onclick="checkAnswer(this, true)">Report as phishing and do not click any link.</button>
+            </div>
+
+            <div class="question" id="q2">
+                <p><strong>Q2: Which of the following is a key sign of a phishing website?</strong></p>
+                <button onclick="checkAnswer(this, true)">Domain name spelled slightly differently than official site.</button>
+                <button onclick="checkAnswer(this, false)">Site uses HTTPS encryption.</button>
+            </div>
+
+            <div id="quiz-result"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
